@@ -30,7 +30,6 @@ export const productsApi = createApi({
             'getProducts',
             undefined,
             (draft) => {
-              console.log(draft);
               const tempId = draft.length + 1;
               draft.push({ id: tempId, ...product } as Product);
             },
